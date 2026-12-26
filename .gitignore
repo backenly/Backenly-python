@@ -1,0 +1,38 @@
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# virtual environments
+.venv/
+venv/
+
+# build output
+build/
+dist/
+*.egg-info/
+
+# env and secrets (never commit real values; only *.example may be tracked)
+.env
+.env.*
+!.env.example
+.pypirc
+
+# logs
+*.log
+
+# coverage and test output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
